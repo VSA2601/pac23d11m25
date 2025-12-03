@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Random Numbers Example</title>
+</head>
+<body>
+    <h2>Random Numbers and their Rounded Values:</h2>
+    <script>
+        let count = 10; // how many numbers to generate
+
+        for (let i = 0; i < count; i++) {
+            // Generate a random number between 0 and 100
+            let number = Math.random() * 100;
+
+            // Round using Math.round
+            let rounded = Math.round(number);
+
+            // Print both directly on the page
+            document.write("Original: " + number + " | Rounded: " + rounded + "<br>");
+        }
+    </script>
+</body>
+</html>
